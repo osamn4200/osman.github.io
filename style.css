@@ -17,3 +17,22 @@ body {
     color: var(--text-color);
 }
 /* ... (RESTEN AF STYLESHEET) ... */
+/* --- Om Mig Sektion --- */
+.about {
+    padding: 50px 0;
+    background-color: var(--bg-light);
+}
+
+.about h3 {
+    text-align: center;
+    color: var(--secondary-color);
+    font-size: 2em;
+    margin-bottom: 30px;
+}
+
+.about p {
+    font-size: 1.1em;
+    max-width: 800px;
+    margin: 15px auto;
+    text-align: justify;
+}
