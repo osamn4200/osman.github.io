@@ -1,0 +1,19 @@
+:root {
+    /* ... (Kopier det komplette moderne CSS fra mit tidligere svar) ... */
+    /* (Sikrer professionelt look og layout) */
+    --primary-color: #007bff; /* Stærk blå */
+    --secondary-color: #343a40; /* Mørkegrå */
+    --bg-light: #f8f9fa;
+    --bg-dark: #ffffff;
+    --text-color: #212529;
+    --accent-green: #28a745;
+}
+/* [Kopier RESTEN af CSS'en her] */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    background-color: var(--bg-light);
+    color: var(--text-color);
+}
+/* ... (RESTEN AF STYLESHEET) ... */
